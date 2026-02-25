@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+
+body{
+    background-color: #f8fafc;
+}
+
+aside{
+     border-right: 2px solid rgba(0, 0, 0, 0.114);
+}
+
+#link{
+    display: flex;
+    align-items: center;
+    width: 90%;
+    height: 6vh;
+    border-radius: 10px;
+    padding-left:2vh;
+}
+
+#link:hover{
+     background-color:rgba(243, 244, 246, 0.066);
+    border-radius: 10px;
+     width: 90%;
+      border-bottom: solid #4f46e5;
+}
+
+.event-day {
+  background: #4f46e5 !important;
+  color: white !important;
+  border: black 2 solid;
+}
+
+#Flow {
+  font-family: "Bungee", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+#auth{
+    font-family: "Bungee", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
